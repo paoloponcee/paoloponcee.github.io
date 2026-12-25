@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paolo Ponce · links</title>
+<meta name="description" content="Paolo Ponce: comunicador, músico y fotógrafo. Todos mis links.">
+<meta property="og:title" content="Paolo Ponce">
+<meta property="og:description" content="comunicador · músico · fotógrafo">
+<meta property="og:image" content="foto.jpg">
+<style>
+  /* Colores y letra: cámbialos aquí */
+  :root{
+    --fondo:#07090f;
+    --texto:#f4f6fb;
+    --suave:#9aa3b8;
+    --azul:#0044FD;
+    --boton:#121726;
+    --borde:#222a40;
+    --letra:"Creato Display","Inter Tight","Segoe UI",system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--fondo);color:var(--texto);font-family:var(--letra);min-height:100vh;display:flex;justify-content:center;padding:48px 20px 40px}
+  main{width:100%;max-width:440px;text-align:center}
+  .foto{width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid var(--azul)}
+  h1{margin-top:18px;font-size:30px;font-weight:800;font-style:italic;letter-spacing:-.04em;line-height:1}
+  h1 b{color:var(--azul)}
+  .bio{margin-top:10px;color:var(--suave);font-size:15px;line-height:1.45}
+  .bio em{color:var(--texto);font-style:normal}
+  nav{margin-top:28px;display:grid;gap:12px}
+  a.l{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:var(--boton);border:1px solid var(--borde);color:var(--texto);text-decoration:none;font-size:16px;font-weight:600;text-align:left;transition:transform .15s,border-color .15s}
+  a.l:hover,a.l:focus-visible{transform:translateY(-2px);border-color:var(--azul);outline:none}
+  a.l.top{background:var(--azul);border-color:var(--azul)}
+  a.l span{font-size:20px;width:26px;text-align:center}
+  a.l small{display:block;color:var(--suave);font-weight:400;font-size:13px;margin-top:2px}
+  a.l.top small{color:#dce6ff}
+  .sec{margin:22px 0 2px;color:var(--suave);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+  footer{margin-top:34px;color:var(--suave);font-size:12px}
+</style>
+</head>
+<body>
+<main>
+  <img class="foto" src="foto.jpg" alt="Paolo Ponce">
+  <h1>paolo <b>ponce</b></h1>
+  <p class="bio">comunicador · músico · fotógrafo<br><em>obsesión actual: nefelibata ☁️</em></p>
+
+  <nav>
+    <a class="l top" href="https://youtu.be/DIX8fL8XzjY"><span>🎧</span><div>tonto/:<small>mi última canción</small></div></a>
+    <a class="l" href="https://wa.me/51903591810"><span>💼</span><div>Trabajemos juntos<small>azul.comunica · escríbeme por WhatsApp</small></div></a>
+
+    <p class="sec">mis universos</p>
+    <a class="l" href="https://instagram.com/ppcomunik"><span>🗂️</span><div>@ppcomunik<small>comunicación integral</small></div></a>
+    <a class="l" href="https://instagram.com/boybluep"><span>🎤</span><div>@boybluep<small>mi música</small></div></a>
+    <a class="l" href="https://instagram.com/rawpao"><span>📷</span><div>@rawpao<small>fotografía</small></div></a>
+    <a class="l" href="https://instagram.com/ohnoamigop"><span>🎞️</span><div>@ohnoamigop<small>un álbum que ya no borraré</small></div></a>
+
+    <p class="sec">también estoy en</p>
+    <a class="l" href="https://tiktok.com/@paoloponcee"><span>🎵</span><div>TikTok</div></a>
+    <a class="l" href="https://facebook.com/paoloponcee"><span>📘</span><div>Facebook</div></a>
+    <a class="l" href="https://www.youtube.com/@paoloponce"><span>▶️</span><div>YouTube</div></a>
+  </nav>
+
+  <footer>꩜ paolo ponce · trujillo, perú</footer>
+</main>
+</body>
+</html>
